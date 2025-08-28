@@ -1,0 +1,361 @@
+TOOL:	xrun(64)	23.03-s003: Started on Jul 23, 2025 at 15:17:50 KST
+xrun(64): 23.03-s003: (c) Copyright 1995-2023 Cadence Design Systems, Inc.
+Loading snapshot worklib.tb_cnn_core:v .................... Done
+xcelium> source /tools/cadence/installs/XCELIUM2303/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *W,SHMPAAX: some objects excluded from $shm_probe due to access restrictions, use +access+r on command line for access to all objects.
+            File: ./tb_cnn_core.v, line = 49, pos = 12
+           Scope: tb_cnn_core
+            Time: 0 FS + 0
+
+[2000] READ INPUT
+[2000] trace file open success
+          if (och == 0) result = $fscanf(fp_f,"\n", dummy);
+                                       |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,106|39): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          if (och == 0) result = $fscanf(fp_f,"\n", dummy);
+                                       |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,106|39): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          if (och == 0) result = $fscanf(fp_f,"\n", dummy);
+                                       |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,106|39): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+[2000] START DUT
+[2000] READ INPUT
+[2000] trace file open success
+          if (och == 0) result = $fscanf(fp_f,"\n", dummy);
+                                       |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,106|39): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          if (och == 0) result = $fscanf(fp_f,"\n", dummy);
+                                       |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,106|39): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          if (och == 0) result = $fscanf(fp_f,"\n", dummy);
+                                       |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,106|39): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+          result = $fscanf(fp_w,"\n", dummy);
+                         |
+xmsim: *W,SYSFMW (./tb_cnn_core.v,107|25): $fscanf --  More arguments passed than specified in the format string.
+[2000] START DUT
+[7000] WRITE OUTPUT
+[7000]  (och=0) result=299257
+[7000]  (och=1) result=377552
+[7000]  (och=2) result=315049
+[7000]  (och=3) result=288214
+[7000]  (och=4) result=266903
+[7000]  (och=5) result=399893
+[7000]  (och=6) result=344034
+[7000]  (och=7) result=265507
+[7000]  (och=8) result=357290
+[7000]  (och=9) result=308928
+[7000]  (och=10) result=329488
+[7000]  (och=11) result=382036
+[7000]  (och=12) result=358809
+[7000]  (och=13) result=400996
+[7000]  (och=14) result=312114
+[7000]  (och=15) result=388981
+[7000] WRITE OUTPUT
+[7000]  (och=0) result=299257
+[7000]  (och=1) result=377552
+[7000]  (och=2) result=315049
+[7000]  (och=3) result=288214
+[7000]  (och=4) result=266903
+[7000]  (och=5) result=399893
+[7000]  (och=6) result=344034
+[7000]  (och=7) result=265507
+[7000]  (och=8) result=357290
+[7000]  (och=9) result=308928
+[7000]  (och=10) result=329488
+[7000]  (och=11) result=382036
+[7000]  (och=12) result=358809
+[7000]  (och=13) result=400996
+[7000]  (och=14) result=312114
+[7000]  (och=15) result=388981
+[17000] FINISH TB
+Simulation complete via $finish(1) at time 170 NS + 0
+./tb_cnn_core.v:216 		$finish;
+xcelium> exit
+TOOL:	xrun(64)	23.03-s003: Exiting on Jul 23, 2025 at 15:17:54 KST  (total: 00:00:04)

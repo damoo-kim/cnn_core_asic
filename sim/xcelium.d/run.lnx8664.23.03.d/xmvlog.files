@@ -1,0 +1,10 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+/data3/khs7998/cnn_core_basic/design/cnn_kernel.v
+/data3/khs7998/cnn_core_basic/design/cnn_acc_ci.v
+/data3/khs7998/cnn_core_basic/design/cnn_core.v
+/data3/khs7998/cnn_core_basic/design/timescale.vh
+/data3/khs7998/cnn_core_basic/design/defines_cnn_core.vh
+/data3/khs7998/cnn_core_basic/sim/tb_cnn_core.v
